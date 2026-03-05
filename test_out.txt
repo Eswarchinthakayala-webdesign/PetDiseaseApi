@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "E:\backend-prediction\test_api.py", line 9, in <module>
+    from fastapi.testclient import TestClient
+ModuleNotFoundError: No module named 'fastapi'

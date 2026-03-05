@@ -1,0 +1,1 @@
+Unable to copy 'C:\\Python313\\Lib\\venv\\scripts\\nt\\venvlauncher.exe' to 'E:\\backend-prediction\\venv\\Scripts\\python.exe'
