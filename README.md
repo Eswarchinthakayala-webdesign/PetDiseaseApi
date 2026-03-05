@@ -64,8 +64,8 @@ graph LR
 #### 1. Setup Environment
 ```bash
 # Clone the repository
-git clone <your-repo-url>
-cd backend-prediction
+git clone https://github.com/Eswarchinthakayala-webdesign/PetDiseaseApi.git
+cd PetDiseaseApi
 
 # Create & activate virtual environment
 python -m venv venv
