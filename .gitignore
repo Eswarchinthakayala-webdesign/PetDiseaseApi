@@ -18,6 +18,7 @@ runs/
 uploads/*
 !uploads/.gitkeep
 yolov8n-cls.pt
+data/
 
 # Distribution / packaging
 dist/
