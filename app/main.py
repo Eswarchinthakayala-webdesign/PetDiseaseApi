@@ -231,6 +231,12 @@ async def predict(
 
         return response
 
+    except ValueError as e:
+        logger.warning(f"Validation failed for '{file.filename}': {e}")
+        raise HTTPException(
+            status_code=400,
+            detail=str(e),
+        )
     except FileNotFoundError as e:
         logger.error(f"Missing model file: {e}")
         raise HTTPException(
